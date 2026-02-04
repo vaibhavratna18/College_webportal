@@ -1,0 +1,52 @@
+
+#upic{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid gray;
+}
+.nav-item{
+    margin-left: 50px;
+}
+.navbox{
+ margin: 40px;
+min-height: 100px;
+background-color:#7D6608;
+color:white;
+padding:5% ;
+text-align: center;
+text-decoration: none;
+}
+
+.navbox:hover{
+  
+   background-color:#7D6608;
+   color:white;
+   text-decoration: none;
+   }
+
+#changebox{
+    min-height: 400px;
+    padding: 3%;
+    border-radius: 5px;
+}
+#feedbox{
+    min-height: 400px;
+    padding: 3%;
+    border-radius: 5px;
+}
+#uploadbox{
+    min-height: 400px;
+    padding: 3%;
+    border-radius: 5px;
+}
+#profilebox{
+    min-height: 700px;
+
+}
+#userpic{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid rgb(11, 238, 22);
+}
